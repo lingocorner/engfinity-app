@@ -1,6 +1,6 @@
 # EngFINITY — English Without Limits.
 
-ลิงก์สำหรับแชร์: **https://sirasitragtong-cmd.github.io/engfinity-app/**
+ลิงก์สำหรับแชร์: **https://lingocorner.github.io/engfinity-app/**
 
 repo นี้มีแค่หน้าทางเข้า (GitHub Pages) ที่พาไปยังเว็บจริงของ EngFINITY ที่ <https://engfinity.onrender.com> โดยอัตโนมัติ
 ตัวเว็บ (Laravel) รันบน Render แพ็กเกจฟรี ฐานข้อมูลอยู่บน TiDB Cloud Starter (ฟรี) และโค้ดอยู่ใน repo `ENGFINITY` (private)
